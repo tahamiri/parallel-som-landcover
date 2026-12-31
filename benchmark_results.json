@@ -1,0 +1,32 @@
+[
+  {
+    "n_workers": 1,
+    "wall_seconds": 5.222743272781372,
+    "speedup": 1.0,
+    "quantization_error": 2.019210016316358
+  },
+  {
+    "n_workers": 2,
+    "wall_seconds": 4.064511060714722,
+    "speedup": 1.2849622487834937,
+    "quantization_error": 2.0193570657748894
+  },
+  {
+    "n_workers": 4,
+    "wall_seconds": 2.6346774101257324,
+    "speedup": 1.982308442281794,
+    "quantization_error": 2.019465927553992
+  },
+  {
+    "n_workers": 8,
+    "wall_seconds": 2.1088545322418213,
+    "speedup": 2.476578252758537,
+    "quantization_error": 2.019442584662623
+  },
+  {
+    "n_workers": 16,
+    "wall_seconds": 2.4124040603637695,
+    "speedup": 2.1649537731228277,
+    "quantization_error": 2.019460448159849
+  }
+]
